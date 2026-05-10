@@ -2,7 +2,7 @@
 
 A premium, modern Sales Operations Dashboard built with Next.js 16 and React 19. This dashboard provides a comprehensive suite of tools for sales teams to track performance, manage pipelines, and forecast revenue with high-fidelity visualizations.
 
-![Sales Ops Dashboard](https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=2070)
+![Sales Ops Dashboard](./public/dashboard-preview.png)
 
 ## ✨ Features
 
